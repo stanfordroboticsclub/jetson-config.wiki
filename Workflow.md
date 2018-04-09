@@ -1,0 +1,3 @@
+Where do you edit files?
+
+We expect every member of the team to have a Linux virtual machine running ROS on their personal laptop. You can clone one of our GitHub repos into this environment, write your code, then push your changes. You can then SSH into admin account (called `nvidia` on the Jetson), navigate to `/home/nvidia/catkin_ws/src/[your_repo]` and `git pull` to update the code. To get the password for this account, message @rachel0 on Slack.
