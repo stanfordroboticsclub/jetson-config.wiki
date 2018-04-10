@@ -1,3 +1,5 @@
+Clone these repos:
+
 - stanfordroboticsclub/arm_joystick
 - NVIDIA-Jetson/caffe_ros
 - rachel-1/misc-scripts
@@ -10,3 +12,8 @@
 - ros-teleop/teleop_twist_joy
 - ros-perception/vision_opencv
 - stereolabs/zed-ros-wrapper
+
+Link `enable-wifi-client.bash` to catkin_ws
+
+Download pretrained model to `/home/nvidia/pretrained`
+Copy images from data folder
