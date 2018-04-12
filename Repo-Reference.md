@@ -13,6 +13,12 @@ Clone these repos:
 - ros-perception/vision_opencv
 - stereolabs/zed-ros-wrapper
 
+Suggested ros packages:
+- follow_waypoints (along with http://wiki.ros.org/smach)
+- rgbd_odometry
+- navsat_transform
+- nmea_navsat_driver
+
 Link `enable-wifi-client.bash` to catkin_ws
 
 Download pretrained model to `/home/nvidia/pretrained`
