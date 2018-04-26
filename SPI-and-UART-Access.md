@@ -1,0 +1,1 @@
+Added rules to give read/write permissions to spidev1.0 and I2C-dev. See `.rules` files in the repo. This need to be copied to `/etc/udev/rules.d/`
