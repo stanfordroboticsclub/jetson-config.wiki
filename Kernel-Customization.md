@@ -24,7 +24,7 @@ The following files in `64_TX2/Linux_for_tx2/bootloader/t186ref/BCT` were pulled
 - `tegra186-mb1-bct-pmic-quill-p3310-1000-c01.cfg`
 - `tegra186-mb1-bct-pmic-quill-p3310-1000-c02.cfg`
 - `tegra186-mb1-bct-pmic-quill-p3310-1000-c03.cfg`
-- `tegra186-mb1-bct-pmic-quill-p3310-1000-c04.cfg`
+- `tegra186-mb1-bct-pmic-quill-p3310-1000-c04.cfg`  
 The files are modifications to the Boot Configuration Table (BCT) of the Jetson and also require the Jetson to be re-flashed.
 
 There are also a few changes to the Device Tree Blob (DTB) necessary. The following files in `64_TX2/Linux_for_tx2/kernel/dtb` were pulled from the [Auvidea firmware page](https://auvidea.com/firmware/):
